@@ -1,0 +1,84 @@
+.page-container {
+    text-align: center;
+    padding-top: 40px;
+    background: linear-gradient(to right, #261da5, #4c79c6);
+    color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .page-container h1 {
+    margin-bottom: 10px;
+    font-size: 40px;
+    font-weight: bold;
+    color: rgb(249, 246, 246);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    animation: floatAnimation 3s infinite cubic-bezier(0.455, 0.03, 0.515, 0.955);
+  }
+  
+  @keyframes floatAnimation {
+    0%, 100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    50% {
+      transform: translateY(-5px);
+      opacity: 0.9;
+    }
+  }
+  
+
+  
+  
+  
+
+.form-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+   font-weight: bold;
+}
+
+.card {
+    padding: 30px;
+    border: 1px solid rgb(221, 209, 209);
+    box-shadow: 3px 4px 7px 1px;
+    width : 30%;
+    background-color: rgb(227, 235, 236);
+}
+
+h2{
+    text-align: center;
+    font-weight: bold;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+.link {
+   
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.login-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%; 
+  }
+  
+  .login-image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%; 
+    padding-bottom: 10px;
+  }
+  
+
+@media screen and (max-width:800px)
+{
+     .card {
+        width:300px;
+     }
+}
